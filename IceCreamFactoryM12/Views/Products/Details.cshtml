@@ -1,0 +1,24 @@
+﻿@model IceCreamFactoryM12.Models.Product
+
+@{
+    ViewData["Title"] = "Детайли за продукт";
+}
+
+<h2>Детайли</h2>
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Flavour</h4>
+
+        <p><strong>Порция:</strong> @Model.Portion</p>
+        <p><strong>Цена:</strong> @Model.Price лв.</p>
+        <p><strong>Налично количество:</strong> @Model.Quantity</p>
+
+        @if (!string.IsNullOrEmpty(Model.Description))
+        {
+            <p><strong>Описание:</strong> @Model.Description</p>
+        }
+
+        <a asp-action="Index" class="btn btn-secondary">Назад</a>
+    </div>
+</div>

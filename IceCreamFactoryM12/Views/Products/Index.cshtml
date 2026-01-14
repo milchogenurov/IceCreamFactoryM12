@@ -1,0 +1,35 @@
+﻿@model IEnumerable<IceCreamFactoryM12.Models.Product>
+
+@{
+    ViewData["Title"] = "Сладоледи";
+}
+
+<h2>Налични сладоледи</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Вкус</th>
+            <th>Порция</th>
+            <th>Цена</th>
+            <th>Налично</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model)
+        {
+            <tr>
+                <td>@product.Flavour</td>
+                <td>@product.Portion</td>
+                <td>@product.Price лв.</td>
+                <td>@product.Quantity</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@product.Id" class="btn btn-sm btn-primary">
+                        Детайли
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

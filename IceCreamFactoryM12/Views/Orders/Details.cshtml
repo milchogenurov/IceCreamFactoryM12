@@ -1,0 +1,39 @@
+﻿@model IceCreamFactoryM12.Models.Orders
+
+@{
+    ViewData["Title"] = "Детайли за поръчка";
+}
+
+<h2>Поръчка № @Model.Id</h2>
+
+<p><strong>Клиент:</strong> @Model.ClientId</p>
+<p><strong>Дата:</strong> @Model.CreatedOn</p>
+<p><strong>Статус:</strong> @Model.Status</p>
+
+<h4>Артикули</h4>
+
+<table class="table table-sm">
+    <thead>
+        <tr>
+            <th>Продукт</th>
+            <th>Количество</th>
+            <th>Ед. цена</th>
+            <th>Сума</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.Product.Flavour</td>
+                <td>@item.Quantity</td>
+                <td>@item.UnitPrice лв.</td>
+                <td>@(item.Quantity* item.UnitPrice) лв.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h4>Общо: @Model.TotalPrice лв.</h4>
+
+<a asp-action="Index" class="btn btn-secondary">Назад</a>

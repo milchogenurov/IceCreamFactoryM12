@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Начало";
+}
+
+<div class="container mt-4">
+
+    <!-- Hero section -->
+    <div class="row mb-5">
+        <div class="col text-center">
+            <h1 class="display-4">Ice Cream Factory 🍦</h1>
+            <p class="lead">
+                Добре дошли в нашата система за управление на сладоледи
+            </p>
+
+            <a asp-controller="Product"
+               asp-action="Index"
+               class="btn btn-primary btn-lg mt-3">
+                Виж продуктите
+            </a>
+        </div>
+    </div>
+
+    <!-- Info cards -->
+    <div class="row text-center">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">🍨 Разнообразие</h5>
+                    <p class="card-text">
+                        Голям избор от вкусове и порции
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">📦 Управление</h5>
+                    <p class="card-text">
+                        Контрол на наличности и поръчки
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">👥 Роли</h5>
+                    <p class="card-text">
+                        Owner, Worker и Client с различни права
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
